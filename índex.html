@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Questões Interativas</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .questao { margin-bottom: 20px; }
+    .alternativa { cursor: pointer; display: block; margin: 5px 0; }
+    .riscada { text-decoration: line-through; color: gray; }
+  </style>
+</head>
+<body>
+  <h1>Questões Interativas</h1>
+  <div class="questao">
+    <p><b>1)</b> Qual a capital do Brasil?</p>
+    <span class="alternativa">A) São Paulo</span>
+    <span class="alternativa">B) Brasília</span>
+    <span class="alternativa">C) Rio de Janeiro</span>
+    <span class="alternativa">D) Salvador</span>
+  </div>
+
+  <script>
+    document.querySelectorAll(".alternativa").forEach(el => {
+      el.addEventListener("click", () => el.classList.toggle("riscada"));
+    });
+  </script>
+</body>
+</html>
